@@ -1,0 +1,48 @@
+/* ROSECODES — NEON SIGNAL */
+/* CONTENEDOR */
+.neon-search {max-width: 700px; margin: 0 auto; padding: 30px; box-sizing: border-box; overflow: hidden; position: relative; background: radial-gradient(ellipse at 95% 5%, color-mix(in srgb, var(--ns-accent) 13%, transparent), transparent 38%), linear-gradient(145deg, var(--ns-bg), var(--ns-panel)); border: 1px solid var(--ns-line); outline: 1px solid color-mix(in srgb, var(--ns-accent) 8%, transparent); outline-offset: 4px; color: var(--ns-text); font-family: Arial, sans-serif; font-size: 13px; line-height: 1.8;}
+.neon-search * {box-sizing: border-box;}
+.neon-search br {display: none!important;}
+
+/* CABECERA */
+.neon-search .ns-header {display: flex; justify-content: space-between; align-items: center; gap: 15px; padding-bottom: 5px; border-bottom: 1px solid var(--ns-line);}
+.neon-search .ns-brand {color: var(--ns-accent); font-size: 11px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase;}
+.neon-search .ns-system {color: var(--ns-muted); font-size: 9px; letter-spacing: 2px;}
+.neon-search .ns-online {color: var(--ns-accent); font-size: 9px; letter-spacing: 1px; white-space: nowrap;}
+
+/* TÍTULO PRINCIPAL */
+.neon-search .ns-heading {position: relative; padding: 0 35px;}
+.neon-search .ns-label {color: var(--ns-accent); font-size: 9px; letter-spacing: 3px; text-transform: uppercase;}
+.neon-search .ns-name {margin: 0px; color: var(--ns-title); font-size: clamp(25px, 5vw, 37px); line-height: 110%; font-weight: bold; letter-spacing: -1px; text-transform: uppercase; overflow-wrap: anywhere;}
+.neon-search .ns-subtitle {color: var(--ns-muted); font-size: 12px; font-style: italic; letter-spacing: .5px;}
+.neon-search .ns-heading img {max-width: 100%; height: auto;}
+
+/* DECORACIÓN */
+.neon-search .ns-divider {display: flex; align-items: center; gap: 15px; margin: 0; color: var(--ns-accent); font-size: 10px; letter-spacing: 2px;}
+.neon-search .ns-divider:before {content: ""; width: 35px; height: 2px; background: var(--ns-accent); box-shadow: 0 0 8px var(--ns-accent);}
+.neon-search .ns-divider:after {content: ""; flex: 1; height: 1px; background: var(--ns-line);}
+
+/* SECCIONES */
+.neon-search .ns-section {display: grid; grid-template-columns: 150px minmax(0, 460px); gap: 10px; padding: 19px 0; border-bottom: 1px solid var(--ns-line);}
+.neon-search .ns-section-title {color: var(--ns-accent); font-size: 10px; font-weight: bold; letter-spacing: 1.5px; text-transform: uppercase;}
+.neon-search .ns-section p {margin: 0; color: var(--ns-text);font-size:14px;line-height:110%;text-align:justify}
+
+/* PIE */
+.neon-search .ns-footer {display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 24px; padding-top: 15px;}
+.neon-search .ns-footer span {color: var(--ns-muted); font-size: 9px; letter-spacing: 2px;}
+.neon-search .ns-footer span:last-child {color: var(--ns-accent);}
+
+/* CRÉDITOS */
+.neon-search .ns-credit {margin-top: 17px; text-align: center; color: var(--ns-muted); font-size: 8px; letter-spacing: 3px; opacity: .75;}
+.neon-search .ns-credit a {color: var(--ns-accent); font-size: 11px; margin-right: 5px; text-decoration: none; text-shadow: 0 0 7px var(--ns-accent);}
+
+/* ENLACES */
+.neon-search a {color: var(--ns-accent); text-decoration: none; transition: .3s;}
+.neon-search a:hover {text-shadow: 0 0 8px var(--ns-accent);}
+
+/* MÓVILES */
+@media screen and (max-width: 500px) {
+.neon-search {padding: 20px;}
+.neon-search .ns-section {grid-template-columns: 1fr; gap: 5px;}
+.neon-search .ns-heading {padding: 27px 0;}
+}
