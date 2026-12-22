@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="350" height="400" viewBox="0 0 350 400" xml:space="preserve">
+<desc>Created with Fabric.js 6.5.3</desc>
+<defs>
+</defs>
+<g transform="matrix(1.7994 0 0 1.7994 173.6263 192.3103)"  >
+<linearGradient id="SVGID_242" gradientUnits="objectBoundingBox" gradientTransform="matrix(1 0 0 1 0 0)"  x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" style="stop-color:rgb(232,192,195);stop-opacity: 1"/>
+<stop offset="50%" style="stop-color:rgb(216,163,168);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(196,138,146);stop-opacity: 1"/>
+</linearGradient>
+<path style="stroke: url(#SVGID_242); stroke-width: 0.75; stroke-dasharray: none; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"  transform=" translate(-100, -117.5)" d="M 100 12 C 48 12 12 48 12 100 L 12 223 L 188 223 L 188 100 C 188 48 152 12 100 12 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(1.8402 0 0 1.8402 173.6263 192.3103)"  >
+<linearGradient id="SVGID_243" gradientUnits="objectBoundingBox" gradientTransform="matrix(1 0 0 1 0 0)"  x1="0" y1="1" x2="1" y2="0">
+<stop offset="0%" style="stop-color:rgb(243,221,182);stop-opacity: 1"/>
+<stop offset="50%" style="stop-color:rgb(212,176,126);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(155,116,84);stop-opacity: 1"/>
+</linearGradient>
+<path style="stroke: url(#SVGID_243); stroke-width: 1; stroke-dasharray: 2 4; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"  transform=" translate(-100, -117.5)" d="M 100 17 C 51 17 17 51 17 100 L 17 218 L 183 218 L 183 100 C 183 51 149 17 100 17 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.5734 -0.1219 0.1219 0.5734 45.7882 55.1793)"  >
+<linearGradient id="SVGID_244" gradientUnits="objectBoundingBox" gradientTransform="matrix(1 0 0 1 0 0)"  x1="0" y1="1" x2="1" y2="0">
+<stop offset="0%" style="stop-color:rgb(243,221,182);stop-opacity: 1"/>
+<stop offset="50%" style="stop-color:rgb(212,176,126);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(155,116,84);stop-opacity: 1"/>
+</linearGradient>
+<path style="stroke: url(#SVGID_244); stroke-width: 1; stroke-dasharray: none; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"  transform=" translate(0, 8)" d="M 0 0 C -5 -8 -4 -15 0 -16 C 4 -15 5 -8 0 0 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.5611 -0.1193 0.1193 0.5611 52.0935 59.3026)"  >
+<linearGradient id="SVGID_245" gradientUnits="objectBoundingBox" gradientTransform="matrix(1 0 0 1 0 0)"  x1="0" y1="1" x2="1" y2="0">
+<stop offset="0%" style="stop-color:rgb(243,221,182);stop-opacity: 1"/>
+<stop offset="50%" style="stop-color:rgb(212,176,126);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(155,116,84);stop-opacity: 1"/>
+</linearGradient>
+<path style="stroke: url(#SVGID_245); stroke-width: 1; stroke-dasharray: none; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"  transform=" translate(-7.5, 0)" d="M 0 0 C 7 -5 14 -4 15 0 C 14 4 7 5 0 0 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.501 -0.1065 0.1065 0.501 42.9644 62.4367)"  >
+<linearGradient id="SVGID_247" gradientUnits="objectBoundingBox" gradientTransform="matrix(1 0 0 1 0 0)"  x1="0" y1="1" x2="1" y2="0">
+<stop offset="0%" style="stop-color:rgb(243,221,182);stop-opacity: 1"/>
+<stop offset="50%" style="stop-color:rgb(212,176,126);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(155,116,84);stop-opacity: 1"/>
+</linearGradient>
+<path style="stroke: url(#SVGID_247); stroke-width: 1; stroke-dasharray: none; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"  transform=" translate(7, -1.6946)" d="M 0 0 C -6 7 -13 6 -14 2 C -13 -2 -6 -3 0 0 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(-0.3542 -0.2726 0.2726 -0.3542 47.1415 65.2089)"  >
+<linearGradient id="SVGID_248" gradientUnits="objectBoundingBox" gradientTransform="matrix(1 0 0 1 0 0)"  x1="0" y1="1" x2="1" y2="0">
+<stop offset="0%" style="stop-color:rgb(243,221,182);stop-opacity: 1"/>
+<stop offset="50%" style="stop-color:rgb(212,176,126);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(155,116,84);stop-opacity: 1"/>
+</linearGradient>
+<path style="stroke: url(#SVGID_248); stroke-width: 1; stroke-dasharray: none; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: none; fill-rule: nonzero; opacity: 1;"  transform=" translate(4.5706, 6)" d="M 0 0 C -8 -3 -11 -10 -8 -12 C -5 -12 -2 -6 0 0 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(-0.8292 0.1763 -0.1763 -0.8292 47.1415 60.5264)"  >
+<linearGradient id="SVGID_249" gradientUnits="objectBoundingBox" gradientTransform="matrix(1 0 0 1 0 0)"  x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" style="stop-color:rgb(232,192,195);stop-opacity: 1"/>
+<stop offset="50%" style="stop-color:rgb(216,163,168);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(196,138,146);stop-opacity: 1"/>
+</linearGradient>
+<circle style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_249); fill-rule: nonzero; opacity: 1;"  cx="0" cy="0" r="1.4" />
+</g>
+</svg>
